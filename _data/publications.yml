@@ -1,5 +1,25 @@
 # Most recent first. Your name is bolded automatically.
 # Titles link to their arXiv or publisher records.
+- title: Learning Rate Decay Can Exponentially Accelerate SGD for Global Optimization of Nonconvex Functions
+  authors: Guneykan Ozgul, Dylan Herman, Junhyung Lyle Kim, Shree Hari Sureshbabu, Shouvanik Chakrabarti
+  venues: [NeurIPS 2026]
+  url: https://arxiv.org/abs/2611.12769
+
+- title: No Exponential Quantum Advantage for Decoded Quantum Interferometry with Local Quantum Decoders
+  authors: Brandon Augustino, Shouvanik Chakrabarti, Enrico Fontana, Dylan Herman, Guneykan Ozgul, Ruslan Shaydulin, Shreehari Sureshbabu, Jacob Watkins
+  venues: [Preprint 2026]
+  url: https://arxiv.org/abs/2611.12718
+
+- title: A Fully Polynomial Approximation Algorithm for the Sherrington-Kirkpatrick Model
+  authors: Dylan Herman, Shouvanik Chakrabarti, Junhyung Lyle Kim, Guneykan Ozgul
+  venues: [Preprint 2026]
+  url: https://arxiv.org/abs/2611.05446
+
+- title: The Quartic Gap Between Quantum and Dequantized Algorithms for Linear Algebra Is Tight
+  authors: Shouvanik Chakrabarti, Dylan Herman, Junhyung Lyle Kim, Guneykan Ozgul
+  venues: [Preprint 2026]
+  url: https://arxiv.org/abs/2610.42069
+
 - title: From Quantum Tunneling to Classical Optimization through Instantons
   authors: Jiayu Shen, Dylan Herman, Guneykan Ozgul, Akshay Seshadri, Junhyung Lyle Kim, Shree Hari Sureshbabu, Shouvanik Chakrabarti, Niraj Kumar
   venues: [Preprint 2026]
@@ -17,7 +37,7 @@
 
 - title: Near-Optimal Quantum Lower Bounds for Convex Optimization via Fourier Rank
   authors: Brandon Augustino, Shouvanik Chakrabarti, Enrico Fontana, Dylan Herman, Junhyung Lyle Kim, Guneykan Ozgul, Nadezhda Voronova
-  venues: [Preprint 2026]
+  venues: [QIP 2027]
   url: https://arxiv.org/abs/2609.09035
 
 - title: Quantum Speedups for Group Relaxations of Integer Linear Programs
